@@ -1,0 +1,9 @@
+export const tcURL = 'https://box.tekom.com.tw'; // 智基 API -- 正式機 'http://60.249.120.228';
+export const tcURL2 = 'https://box.tekom.com.tw:1111'; // 智基 API -- 測試機;
+export const chtURL = 'https://lod.ott2b.hinet.net'; // (已棄用) 中華 API， Test machine :  https://lod.stg.ott2b.hinet.net
+export const msgURL = 'http://192.168.10.245/lod_apis'; // 傳訊 API
+// export const juruiURL = 'https://lod.jrbooks.com.tw/lod_apis'; // 從智基拷貝來的 API (可供讀寫用)
+export const juruiURL = 'https://cek.aivod.com.tw/115_api';  // 從智基拷貝來的 API (可供讀寫用--新)
+export const centerURL = 'http://192.168.10.235/api'; // 中控 API
+export const juruiQuestionURL = 'https://api.jrbooks.com.tw/api'; // 鉅銳問卷 API
+export const juruiOld2NewURL = 'https://115api.aivod.com.tw/old2new';

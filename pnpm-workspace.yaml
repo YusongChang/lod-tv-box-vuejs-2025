@@ -1,0 +1,6 @@
+allowBuilds:
+  '@fortawesome/fontawesome-free': true
+  '@parcel/watcher': true
+  core-js: true
+  ejs: true
+  yorkie: true

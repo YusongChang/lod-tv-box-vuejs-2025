@@ -1,0 +1,263 @@
+#wrapper {
+    user-select: none;
+    position: relative;
+    min-height: 100%;
+    background: url("../assets/img/LOD_CEK_HOME_NOBTN.jpg") no-repeat center center / cover;
+
+    #dateTime {
+        position: absolute;
+        top: 100px;
+        left: 4%;
+        color: white;
+        font-size: $fontSize_em_1_25;
+        width: 100%;
+    }
+
+    #enter-btn {
+        position: absolute;
+        top: 46.3%;
+        left: 28.9%;
+        transform: translate(-50%, -50%);
+        width: 14.2%;
+        cursor: pointer;
+
+        &:hover {
+            content: url("../assets/img/enterBtn_hover.png");
+        }
+    }
+
+    .link-img-btn {
+        position: absolute;
+        top: 46.3%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 14.2%;
+        cursor: pointer;
+        transition: filter 0.2s ease, transform 0.2s ease;
+
+        &:hover {
+            filter: brightness(1.12);
+            transform: translate(-50%, -50%) scale(1.03);
+        }
+
+        &:active {
+            transform: translate(-50%, -50%) scale(0.98);
+        }
+    }
+
+    #ai-exam-btn {
+        top: 46.3%;
+        left: 50%;
+    }
+
+    .trans-background {
+        background: unset;
+        box-shadow: unset;
+        color: #ffffff;
+    }
+
+    #settings-reload-btn,
+    .refresh-btn {
+        cursor: pointer;
+    }
+
+    #app-reload-btn {
+        // position: absolute;
+        // left: 200px;
+        content: url("../assets/img/reload.png");
+    }
+
+    .refresh-btn {
+        color: #ffffff;
+    }
+
+    #volume-btn {
+        position: absolute;
+        bottom: 5.5%;
+        left: 170px;
+        color: #ffff;
+        content: url("../assets/img/bluetooth.png");
+        box-shadow: unset;
+    }
+
+    #setting-btn {
+        position: absolute;
+        bottom: 5.5%;
+        left: 80px;
+        content: url("../assets/img/settingBtn_unhover.png");
+
+        &:hover {
+            content: url("../assets/img/settingBtn_hover.png");
+        }
+    }
+
+    #apk-ver {
+        position: absolute;
+        bottom: 0%;
+        left: 10px;
+    }
+
+    #reload-btn {
+        position: absolute;
+        bottom: 3.7%;
+        left: 150px;
+        color: greenyellow;
+        background-color: rgba($color: #d0fbc3, $alpha: 0.2);
+    }
+
+    .setting-panel-btn {
+        cursor: pointer;
+    }
+
+    .v-banner {
+        &.stab-infor {
+            position: absolute !important;
+            bottom: 0;
+            width: 100%;
+        }
+    }
+
+    .v-messages {
+        display: none !important;
+    }
+
+    #volume-mins-btn,
+    #volume-plus-btn {
+        cursor: pointer;
+    }
+}
+
+#web-link-block {
+    position: absolute;
+    top: 46.3%;
+    left: 71.2%;
+    transform: translate(-50%, -50%);
+
+    #super-course-btn,
+    #hight-course-btn,
+    #ai-course-btn,
+    #gold-course-btn,
+    #super-test-btn,
+    #course-116-btn {
+        background: unset;
+        box-shadow: unset;
+        border: unset;
+    }
+
+    #super-course-btn {
+        content: url("../assets/img/super_course_unhover.png");
+
+        &:hover {
+            content: url("../assets/img/super_course_hover.png");
+        }
+    }
+
+    #hight-course-btn {
+        content: url("../assets/img/hight_course_unhover.png");
+
+        &:hover {
+            content: url("../assets/img/hight_course_hover.png");
+        }
+    }
+
+    #ai-course-btn {
+        content: url("../assets/img/ai_course_unhover.png");
+
+        &:hover {
+            content: url("../assets/img/ai_course_hover.png");
+        }
+    }
+
+    #gold-course-btn {
+        content: url("../assets/img/gold_course_unhover.png");
+
+        &:hover {
+            content: url("../assets/img/gold_course_hover.png");
+        }
+    }
+
+    #super-test-btn {
+        content: url("../assets/img/super_test_unhover.png");
+
+        &:hover {
+            content: url("../assets/img/super_test_hover.png");
+        }
+    }
+
+    #course-116-btn {
+        content: url("../assets/img/course_116_unhover.png");
+        width: 14.1vw;
+        height: auto;
+
+        &:hover {
+            content: url("../assets/img/course_116_hover.png");
+        }
+    }
+}
+
+.super-course-btn,
+.hight-course-btn,
+.ai-course-btn,
+.gold-course-btn,
+.super-test-btn {
+    background: unset;
+    box-shadow: unset;
+    border: unset;
+}
+
+.super-course-btn {
+    content: url("../assets/img/super_course_unhover.png");
+
+    &:hover {
+        content: url("../assets/img/super_course_hover.png");
+    }
+}
+
+.hight-course-btn {
+    content: url("../assets/img/hight_course_unhover.png");
+
+    &:hover {
+        content: url("../assets/img/hight_course_hover.png");
+    }
+}
+
+.ai-course-btn {
+    content: url("../assets/img/ai_course_unhover.png");
+
+    &:hover {
+        content: url("../assets/img/ai_course_hover.png");
+    }
+}
+
+.gold-course-btn {
+    content: url("../assets/img/gold_course_unhover.png");
+
+    &:hover {
+        content: url("../assets/img/gold_course_hover.png");
+    }
+}
+
+.super-test-btn {
+    content: url("../assets/img/super_test_unhover.png");
+
+    &:hover {
+        content: url("../assets/img/super_test_hover.png");
+    }
+}
+
+#web-link-block-setting {
+    width: 100%;
+
+    #youtub-link {
+        content: url("../assets/img/youtube-logo.png");
+    }
+
+    #google-play-link {}
+
+    #youtub-link,
+    #google-play-link {
+        background: unset;
+        box-shadow: unset;
+        border: unset;
+    }
+}
